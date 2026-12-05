@@ -26,6 +26,14 @@ Muhammad Taha Khan
 5 December 2026
 
 
+**My PR to Partner (Taha):** https://github.com/Taha-Coder-New/devops-assignment-1/pull/2
+
+
+
+
+
+
+
 ## Part 1: DevOps concepts
 
 ### Task 1: Problems in setup and DevOps fixes
@@ -188,6 +196,15 @@ Hello from B
 EOF
 git add greeting.txt
 git commit -m "Resolve conflict by keeping both greetings"
+
+
+
+
+### Task 3 (Partner Task)
+**PR I sent to my partner:** https://github.com/Taha-Coder-New/devops-assignment-1/pull/2
+**PR my partner sent to me:** (https://github.com/yaseenizhar/devops-assignment-1/pull/2)
+
+
 
 
 
