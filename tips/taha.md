@@ -1,0 +1,3 @@
+- Commit small changes often and write clear commit messages.
+- Never commit passwords, private keys or .env files to Git.
+- Automate repeated tasks with scripts and check their logs.
