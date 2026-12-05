@@ -27,7 +27,7 @@ Muhammad Taha Khan
 
 
 **My PR to Partner (Taha):** https://github.com/Taha-Coder-New/devops-assignment-1/pull/2
-
+**Partner's PR to Me:** (https://github.com/yaseenizhar/devops-assignment-1/pull/2)
 
 
 
@@ -203,7 +203,7 @@ git commit -m "Resolve conflict by keeping both greetings"
 ### Task 3 (Partner Task)
 **PR I sent to my partner:** https://github.com/Taha-Coder-New/devops-assignment-1/pull/2
 **PR my partner sent to me:** (https://github.com/yaseenizhar/devops-assignment-1/pull/2)
-
+**PR my partner sent to me:** (https://github.com/yaseenizhar/devops-assignment-1/pull/2)
 
 
 
